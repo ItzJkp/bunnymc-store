@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Explore BunnyMC ranks and coins. Purchase enquiries are handled through our Discord community.">
+  <title>BunnyMC Store | Ranks & Coins</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BunnyMC Store home">
+      <span class="brand-mark">B</span><span class="brand-copy"><strong>BUNNY<span>MC</span></strong><small>OFFICIAL STORE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#ranks" class="nav-link">Ranks</a>
+      <a href="#coins" class="nav-link">Coins</a>
+      <a class="nav-discord" href="https://discord.gg/qUc4F5VMs4" target="_blank" rel="noopener">Join Discord <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-section hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> BUNNYMC • SURVIVAL ECONOMY</div>
+        <h1>LEVEL UP YOUR<br><span>BUNNYMC</span> EXPERIENCE.</h1>
+        <p class="hero-copy">Make your mark. Unlock more possibilities. Explore ranks and coins available in the BunnyMC community.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#ranks">Explore ranks <span>→</span></a>
+          <a class="button button-ghost" href="#coins">Browse coins</a>
+        </div>
+        <div class="hero-footnote"><span class="shield-icon">✦</span> Purchases are arranged safely through our Discord ticket system.</div>
+      </div>
+      <div class="hero-art" aria-label="Purple glowing BunnyMC emblem illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-emblem"><div class="emblem-inner"><span>Ｂ</span><small>BUNNYMC</small></div></div>
+        <div class="float-card float-card-top"><span class="float-icon">✧</span><div><b>YOUR ADVENTURE</b><small>STARTS HERE</small></div></div>
+        <div class="float-card float-card-bottom"><span class="float-icon">◈</span><div><b>COMMUNITY FIRST</b><small>PLAY • TRADE • COMPETE</small></div></div>
+      </div>
+      <a class="scroll-cue" href="#highlights"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="page-section highlights" id="highlights">
+      <div class="section-heading centered">
+        <div class="eyebrow">THE BUNNYMC STORE</div>
+        <h2>More ways to <span>play your way.</span></h2>
+        <p>Find the extras that suit your adventure.</p>
+      </div>
+      <div class="feature-grid">
+        <a class="feature-card" href="#ranks"><div class="feature-icon rank-icon">♛</div><div class="feature-meta">01 / RANKS</div><h3>Stand out from the crowd.</h3><p>Discover rank packages and their listed perks.</p><span class="card-arrow">Explore ranks ↗</span></a>
+        <a class="feature-card" href="#coins"><div class="feature-icon coin-icon">◉</div><div class="feature-meta">02 / COINS</div><h3>Fuel your economy.</h3><p>Browse coin packages for the BunnyMC economy.</p><span class="card-arrow">Explore coins ↗</span></a>
+        <a class="feature-card discord-feature" href="https://discord.gg/qUc4F5VMs4" target="_blank" rel="noopener"><div class="feature-icon discord-icon">◌</div><div class="feature-meta">03 / COMMUNITY</div><h3>Need a hand?</h3><p>Join Discord and open a purchase ticket with our team.</p><span class="card-arrow">Visit Discord ↗</span></a>
+      </div>
+    </section>
+
+    <section class="page-section catalog-section" id="ranks">
+      <div class="section-heading">
+        <div class="eyebrow">CHOOSE YOUR STATUS</div><h2>Find your <span>rank.</span></h2>
+        <p>Explore the available BunnyMC ranks. Ask our team about current pricing and package details.</p>
+      </div>
+      <div class="product-grid" id="rankGrid"></div>
+      <p class="catalog-note">Rank perks, availability and prices can change. Confirm the current details in Discord before purchasing.</p>
+    </section>
+
+    <section class="page-section catalog-section coins-section" id="coins">
+      <div class="section-heading">
+        <div class="eyebrow">IN-GAME CURRENCY</div><h2>Get more <span>coins.</span></h2>
+        <p>Browse coin packages and contact our team to arrange a purchase.</p>
+      </div>
+      <div class="product-grid" id="coinGrid"></div>
+      <p class="catalog-note">Coin amounts and prices shown here are editable examples. Confirm the final details with staff in Discord.</p>
+    </section>
+
+    <section class="discord-cta">
+      <div class="cta-orb"></div><div class="cta-content"><div class="eyebrow">READY WHEN YOU ARE</div><h2>Let's get you <span>sorted.</span></h2><p>All purchase enquiries are handled through BunnyMC Discord. Join the server and open a purchase ticket to get started.</p><a class="button button-primary" href="https://discord.gg/qUc4F5VMs4" target="_blank" rel="noopener">Open BunnyMC Discord <span>↗</span></a></div>
+      <div class="cta-symbol">B<span>MC</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">B</span><span class="brand-copy"><strong>BUNNY<span>MC</span></strong><small>OFFICIAL STORE</small></span></a>
+    <p>© <span id="year"></span> BunnyMC. All rights reserved.</p>
+    <a href="https://discord.gg/qUc4F5VMs4" target="_blank" rel="noopener">Discord ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
